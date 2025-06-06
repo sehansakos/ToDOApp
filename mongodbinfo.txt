@@ -1,0 +1,9 @@
+MongoDB Atlas Cluster https://www.mongodb.com/atlas
+Cluster Details
+Cluster Name: Cluster0
+Username: todoListApp
+Password: SehKos44
+Connect to Cluster0
+Add your connection string into your application code:
+mongodb+srv://sehansakosgolla:SehKos44@cluster0.6xdccju.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+Replace SehKos44 with the password for the todoListApp user.
